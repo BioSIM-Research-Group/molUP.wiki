@@ -120,7 +120,7 @@ It is time to navigate to the "Input" tab of molUP and prepare the input file.
 * Setup the calculation's keywords
 * Set the charge and spin multiplicity of each layer of your system. Tip: You could use the automatic charges calculator to fill these fields (click on the menu "Charge and Multiplicity" > "Calculate charges based on the available MM charges")
 * Check if the connectivity is filled
-* **Add you MM parameters** using the PRMTOP. Click on the menu "Other information (Parameters, Modredundant...)" > "Load parameters from a PRMTOP file" and choosing the PRMTOP file that contains the parameters (the same you use to load the structure in VMD).
+* **Add your MM parameters** using the PRMTOP. Click on the menu "Other information (Parameters, Modredundant...)" > "Load parameters from a PRMTOP file" and choosing the PRMTOP file that contains the parameters (the same you use to load the structure in VMD).
 
 ![](https://i.imgur.com/sxM5YCT.png)
 
