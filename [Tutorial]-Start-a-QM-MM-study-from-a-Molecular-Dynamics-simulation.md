@@ -106,4 +106,25 @@ molUP will automatically read all the information available for the structure yo
 Now, you are able to use molUP to assign different ONIOM layers (High, Medium or Low level) to the atoms of the model. 
 We suggest to assign the Low-level layer to all system, and then choose the atoms to include the High-level layer. This task can be made using the atom's list provided by molUP or using VMD selections.
 
-![](https://i.imgur.com/whFZh0y.png) ![](https://i.imgur.com/0XiKcCb.png)
+![](https://i.imgur.com/whFZh0y.png)   ![](https://i.imgur.com/0XiKcCb.png)
+
+### 2.4. Freeze atoms
+By default, molUP keep all atoms unfreeze but you can choose atoms to be fixed during the geometry optimizations. You can follow the same workflow of the ONIOM layers assignment to choose each atoms must be fixed.
+
+![](https://i.imgur.com/dz5vEMM.png)
+
+### 2.4. Prepare the input file
+It is time to navigate to the "Input" tab of molUP and prepare the input file. 
+
+* Give a name to your calculation in the "Title section"
+* Setup the calculation's keywords
+* Set the charge and spin multiplicity of each layer of your system. Tip: You could use the automatic charges calculator to fill these fields (click on the menu "Charge and Multiplicity" > "Calculate charges based on the available MM charges")
+* Check if the connectivity is filled
+* **Add you MM parameters** using the PRMTOP. Click on the menu "Other information (Parameters, Modredundant...)" > "Load parameters from a PRMTOP file" and choosing the PRMTOP file that contains the parameters (the same you use to load the structure in VMD).
+
+![](https://i.imgur.com/sxM5YCT.png)
+
+### 2.5 Save the file and launch the calculation using Gaussian
+
+## 3. If you use molUP, please cite:
+H. S. Fernandes, M. J. Ramos, N. M. F. S. A. Cerqueira J. Comput. Chem. 2018, DOI: [10.1002/jcc.25189](http://dx.doi.org/10.1002/jcc.25189)
