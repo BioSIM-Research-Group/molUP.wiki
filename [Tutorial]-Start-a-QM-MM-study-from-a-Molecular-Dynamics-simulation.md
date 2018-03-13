@@ -1,7 +1,7 @@
 The ONIOM QM/MM studies are one of the most used approaches to study the catalytic mechanism of enzymes. Usually, these studies start with a previous minimization and/or Molecular Dynamics (MD) simulation using AMBER. Therefore, this tutorial details all the steps required to build a QM/MM model to study the catalytic mechanism of an enzyme, starting from an MD simulation or geometry minimization.
 
 # Tutorial
-## 1. Use an MD simulation frame or minimization to prepare an initial model
+## 1. Prepare the Structure
 Firstly, you have to choose a frame from your MD simulation or directly from the output of your minimization. Since either MD simulation and minimization are commonly carried out after a solvation process (where a water box is added), the first step consists into a selection of the atoms that will be included in the QM/MM model.
 
 Before you start, you need:
@@ -90,3 +90,20 @@ saveamberparm model model.prmtop model.inpcrd
 The third and fourth lines are only required if you have a ligand that was previously paramaterized.
 
 This step will generate a "model.prmtop" and a "model.inpcrd" files that will be used by molUP to build the QM/MM model.
+
+
+## 2. Prepare the QM/MM model
+Here is the step you will use molUP to build the QM/MM model.
+### 2.1. Load the "model.prmtop" and "model.inpcrd" files
+Firstly, you have to load, in VMD, the two files generated in the previous step. Follow the same steps described at the beginning of this tutorial to load the PRMTOP and coordinates file in VMD.
+
+### 2.2. Open molUP
+molUP will automatically read all the information available for the structure you loaded. (It could take some minutes depending on the size of the molecular system). After that, you will be able to see all the information collected by molUP on its graphical interface.
+
+![](https://i.imgur.com/5OfcpfK.png)
+
+### 2.3. Assign ONIOM layers
+Now, you are able to use molUP to assign different ONIOM layers (High, Medium or Low level) to the atoms of the model. 
+We suggest to assign the Low-level layer to all system, and then choose the atoms to include the High-level layer. This task can be made using the atom's list provided by molUP or using VMD selections.
+
+![](https://i.imgur.com/whFZh0y.png) ![](https://i.imgur.com/0XiKcCb.png)
